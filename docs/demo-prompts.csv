@@ -1,0 +1,38 @@
+prompt,expected_tier
+Hi there!,small
+What is 18 plus 24?,small
+Convert 3 kilometers to meters.,small
+Fix the spelling in this sentence: I recieved teh package.,small
+Define evaporation in one sentence.,small
+What is the capital of Japan?,small
+Which Git command shows my working tree changes?,small
+Write Python code that prints Hello world.,small
+Write a basic HTML heading that says Welcome.,small
+Give CSS to make all paragraph text blue.,small
+Write a SQL query that selects all rows from the users table.,small
+How many days are in a leap year?,small
+Explain how a hash map stores and retrieves values.,medium
+Compare TCP and UDP for a live video chat application.,medium
+Write a polite email asking a coworker to reschedule a meeting.,medium
+Plan a three-day Kyoto trip with one cultural activity each day.,medium
+Implement binary search in Python and explain its O(log n) runtime.,medium
+Outline a simple CRUD API for managing todo items.,medium
+Write a SQL query joining customers and orders to show each customer's order total.,medium
+Give a regular expression for a basic email format and explain it.,medium
+Explain why converting an empty string to an integer raises ValueError and show a fix.,medium
+Explain how JWT authentication works in a web application.,medium
+"If a car travels 60 miles per hour for 2 hours and then 30 miles in another hour, how far does it travel?",medium
+"Summarize this in two sentences: Bees pollinate many crops. Habitat loss and pesticides have reduced some bee populations, so growers are planting more wildflowers.",medium
+Design a distributed payment service that guarantees exactly-once processing across retries and failover.,advanced
+Prove Dijkstra's shortest-path algorithm correct and analyze its time complexity.,advanced
+Diagnose deadlocks and starvation in a multithreaded worker queue and propose a robust fix.,advanced
+Design a globally distributed rate limiter with low latency and consistent limits across regions.,advanced
+"Design an interpreter for a small programming language with lexical scope, closures, and garbage collection.",advanced
+"Develop a root-cause analysis plan for intermittent p99 latency spikes across a queue, cache, and database in production.",advanced
+"Threat-model a password reset flow against account takeover, token leakage, and automated abuse.",advanced
+Derive the Kalman filter update equations from the linear Gaussian state-space assumptions.,advanced
+Compare exact algorithms for solving a traveling-salesperson instance with 200 nodes and explain the computational limits.,advanced
+"Plan a zero-downtime migration of a multi-terabyte database across regions, including rollback and consistency constraints.",advanced
+"Design and implement a neural network training system from scratch, including automatic differentiation and backpropagation.",advanced
+"Analyze a distributed cache invalidation design for stale reads, failover behavior, and consistency tradeoffs.",advanced
+Construct a formal proof that a concurrent work-stealing scheduler is deadlock-free under stated assumptions.,advanced

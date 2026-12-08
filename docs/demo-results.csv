@@ -1,0 +1,38 @@
+prompt,expected_tier,routed_tier,source,confidence,answer_model,match
+Hi there!,small,small,Local classifier,0.7736,gpt-4o-mini,True
+What is 18 plus 24?,small,small,Local classifier,0.8496,gpt-4o-mini,True
+Convert 3 kilometers to meters.,small,small,Local classifier,0.9060,gpt-4o-mini,True
+Fix the spelling in this sentence: I recieved teh package.,small,small,Local classifier,0.8880,gpt-4o-mini,True
+Define evaporation in one sentence.,small,small,Local classifier,0.8511,gpt-4o-mini,True
+What is the capital of Japan?,small,small,Local classifier,0.9692,gpt-4o-mini,True
+Which Git command shows my working tree changes?,small,small,LLM labeler,0.3849,gpt-4o-mini,True
+Write Python code that prints Hello world.,small,small,Local classifier,0.8862,gpt-4o-mini,True
+Write a basic HTML heading that says Welcome.,small,small,Local classifier,0.7390,gpt-4o-mini,True
+Give CSS to make all paragraph text blue.,small,small,LLM labeler,0.5805,gpt-4o-mini,True
+Write a SQL query that selects all rows from the users table.,small,small,LLM labeler,0.5135,gpt-4o-mini,True
+How many days are in a leap year?,small,small,Local classifier,0.8446,gpt-4o-mini,True
+Explain how a hash map stores and retrieves values.,medium,medium,Local classifier,0.7311,gpt-4.1-mini,True
+Compare TCP and UDP for a live video chat application.,medium,medium,Local classifier,0.6019,gpt-4.1-mini,True
+Write a polite email asking a coworker to reschedule a meeting.,medium,medium,Local classifier,0.8695,gpt-4.1-mini,True
+Plan a three-day Kyoto trip with one cultural activity each day.,medium,medium,LLM labeler,0.4484,gpt-4.1-mini,True
+Implement binary search in Python and explain its O(log n) runtime.,medium,medium,LLM labeler,0.5282,gpt-4.1-mini,True
+Outline a simple CRUD API for managing todo items.,medium,medium,Local classifier,0.7870,gpt-4.1-mini,True
+Write a SQL query joining customers and orders to show each customer's order total.,medium,medium,Local classifier,0.7169,gpt-4.1-mini,True
+Give a regular expression for a basic email format and explain it.,medium,medium,Local classifier,0.5952,gpt-4.1-mini,True
+Explain why converting an empty string to an integer raises ValueError and show a fix.,medium,medium,LLM labeler,0.3882,gpt-4.1-mini,True
+Explain how JWT authentication works in a web application.,medium,medium,Local classifier,0.8647,gpt-4.1-mini,True
+"If a car travels 60 miles per hour for 2 hours and then 30 miles in another hour, how far does it travel?",medium,medium,LLM labeler,0.5259,gpt-4.1-mini,True
+"Summarize this in two sentences: Bees pollinate many crops. Habitat loss and pesticides have reduced some bee populations, so growers are planting more wildflowers.",medium,medium,Local classifier,0.6640,gpt-4.1-mini,True
+Design a distributed payment service that guarantees exactly-once processing across retries and failover.,advanced,advanced,Local classifier,0.9587,gpt-4o,True
+Prove Dijkstra's shortest-path algorithm correct and analyze its time complexity.,advanced,advanced,Local classifier,0.8213,gpt-4o,True
+Diagnose deadlocks and starvation in a multithreaded worker queue and propose a robust fix.,advanced,advanced,Local classifier,0.7340,gpt-4o,True
+Design a globally distributed rate limiter with low latency and consistent limits across regions.,advanced,advanced,Local classifier,0.9619,gpt-4o,True
+"Design an interpreter for a small programming language with lexical scope, closures, and garbage collection.",advanced,advanced,Local classifier,0.9244,gpt-4o,True
+"Develop a root-cause analysis plan for intermittent p99 latency spikes across a queue, cache, and database in production.",advanced,advanced,Local classifier,0.7541,gpt-4o,True
+"Threat-model a password reset flow against account takeover, token leakage, and automated abuse.",advanced,advanced,LLM labeler,0.4631,gpt-4o,True
+Derive the Kalman filter update equations from the linear Gaussian state-space assumptions.,advanced,advanced,Local classifier,0.8199,gpt-4o,True
+Compare exact algorithms for solving a traveling-salesperson instance with 200 nodes and explain the computational limits.,advanced,advanced,Local classifier,0.9661,gpt-4o,True
+"Plan a zero-downtime migration of a multi-terabyte database across regions, including rollback and consistency constraints.",advanced,advanced,Local classifier,0.9422,gpt-4o,True
+"Design and implement a neural network training system from scratch, including automatic differentiation and backpropagation.",advanced,advanced,Local classifier,0.9946,gpt-4o,True
+"Analyze a distributed cache invalidation design for stale reads, failover behavior, and consistency tradeoffs.",advanced,advanced,Local classifier,0.9442,gpt-4o,True
+Construct a formal proof that a concurrent work-stealing scheduler is deadlock-free under stated assumptions.,advanced,advanced,Local classifier,0.8801,gpt-4o,True
