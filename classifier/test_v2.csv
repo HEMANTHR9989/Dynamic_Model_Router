@@ -1,0 +1,461 @@
+id,prompt,label,category,split,source
+2,write wildcard pattern matching,advanced,coding,test,v2
+5,Convert 10 minutes to seconds.,small,unit_conversion,test,v1
+18,give me code for a* pathfidning with a custom heuristic on a weighted grid,advanced,coding,test,v2
+25,i need a binary to decimal converter,medium,coding,test,v2
+31,write a bank account class with deposit and withdraw,medium,coding,test,v2
+33,how to write a multi-tenant SaaS backend with row level security,advanced,coding,test,v2
+42,What is the capital of Chile?,small,facts,test,v1
+66,help me with an interpreter for a small programming language in rust,advanced,coding,test,v2
+71,what is the capital of Spain,small,facts,test,v2
+85,"Extract the date mentioned in this text: The workshop on 18 November 2025 will be led by Aisha Rahman, a senior designer. Participants should bring a laptop and arrive by nine in the morning, because the first session starts promptly at nine thirty.",small,long_but_easy,test,v1
+87,write a Rust program for a real time fraud detection pipeline using Kafka and Flink,advanced,coding,test,v2
+91,Compare AWS and Azure for a company already using Microsoft tools. Keep it practical and give a short recommendation.,medium,compare_options,test,v1
+92,code for a tic tac toe game,medium,coding,test,v2
+94,implement inserting into a binary search tree,medium,coding,test,v2
+109,Write a professional email to a client about a delay in delivering the project by one week.,medium,email_writing,test,v1
+112,Explain how the stock market works to a 10-year-old with a simple analogy.,medium,explain_concept,test,v1
+127,Compare Excel and Google Sheets for collaborative budgeting. Keep it practical and give a short recommendation.,medium,compare_options,test,v1
+137,"pls design an end to end ML pipeline for fraud detection covering data validation, feature engineering, model selection, evaluation, monitoring and retraining",advanced,ml_design,test,v2
+139,What is 104 minus 44?,small,arithmetic_simple,test,v1
+162,pls our search service p99 latency doubled after a config change to the connection pool size. cpu looks normal but retries are spiking. walk through a root cause analysis with ranked hypotheses and how to verify each,advanced,incident_analysis,test,v2
+164,what is 'how much is this' in tamil,small,translate_short,test,v2
+165,explain how TCP handshakes work to a beginner,medium,explain_concept,test,v2
+168,what is the capital of Chile for beginners,small,facts,test,v2
+175,give me code for the Paxos protocol in simple way,advanced,coding,test,v2
+177,implement converting a srting to uppercase,small,coding,test,v2
+178,What is the capital of Brazil?,small,facts,test,v1
+183,create a stream processing engine with windowing and exactly once semantics using javascript,advanced,coding,test,v2
+193,php code for printing a 2d mtarix,small,coding,test,v2
+213,"Analyze the trade-offs between strong consistency and eventual consistency for a team with limited DevOps experience. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+217,19 * 6 = ?,small,arithmetic_simple,test,v2
+222,good night,small,chat_trivia,test,v1
+229,"Give me the three key points from this text as bullets: Coral reefs support about a quarter of all marine species despite covering a tiny fraction of the ocean floor. Rising sea temperatures cause bleaching, when corals expel the algae that feed them. Scientists are testing heat-tolerant coral varieties, while conservation groups push for lower emissions and protected zones.",medium,summarize_text,test,v1
+237,What currency is used in Canada?,small,facts,test,v1
+238,explain distributed transactions using sagas and two phase commit and when each fails,advanced,deep_explanation,test,v2
+240,create counting word frequency in a text using java,medium,coding,test,v2
+245,Explain the difference between stocks and bonds to a 10-year-old with a simple analogy.,medium,explain_concept,test,v1
+248,tips to manage time while studying and working,medium,advice_howto,test,v2
+251,Convert 2 km to miles.,small,unit_conversion,test,v1
+258,write a linkedin post about hitting 1000 followers,medium,creative_writing,test,v2
+263,git command to check status,small,easy_commands,test,v2
+271,make a 7 day workout plan for losing weihgt,medium,plan_simple,test,v2
+272,write creating a list of 5 fruits and printing them,small,coding,test,v2
+275,Compare TCP and UDP for a live video chat app. Keep it practical and give a short recommendation.,medium,compare_options,test,v1
+287,hey give me code for a hello world REST endpoint in Express,small,coding,test,v2
+289,write code for inserting into a binary search tree,medium,coding,test,v2
+291,Define a database in one sentence.,small,definitions,test,v1
+300,show me finding the largest of two numbers,small,coding,test,v2
+301,inserting into a binary search tree in c++,medium,coding,test,v2
+302,how to fix SQL error: column does not exist,medium,explain_error,test,v2
+303,what is the capital of Russia,small,facts,test,v2
+313,i need the fibonacci series using memoization,medium,coding,test,v2
+325,i need a rock paper scissors game,medium,coding,test,v2
+328,Write a JavaScript function that checks if the brackets in a string are balanced.,medium,code_short,test,v1
+331,"Write a cron expression that runs a job every weekday at 9:30 AM, and explain each field.",medium,regex_shell,test,v1
+333,A car drives at 50 km/h for 1 hours and then at 90 km/h for 1 hours. What is its average speed for the whole trip?,medium,word_problem_2step,test,v1
+339,who created you?,small,chat_trivia,test,v1
+344,create checking if a string is a palindrome ignoring case and punctuation using Java,medium,coding,test,v2
+347,"Design a log aggregation pipeline that supports millions of concurrent connections with 99.99% availability and sub-100ms p99 latency. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+350,make depth first search on a graph,medium,coding,test,v2
+352,help me with a hello world program in c#,small,coding,test,v2
+354,what is the freezing point of water in fahrenheit?,small,trivia,test,v2
+376,Give me 10 names for a productivity app aimed at students.,medium,brainstorm,test,v1
+378,urgent: write code for checking if two strings are anagrams in c#,medium,coding,test,v2
+389,how to write a skip list,advanced,coding,test,v2
+400,"Why is it hard to build a truly random number generator, and how do cryptographic systems cope?",advanced,short_but_hard,test,v1
+405,115 - 76,small,arithmetic_simple,test,v2
+416,can you show me checking if two strings are anagrams,medium,coding,test,v2
+417,help me with checking if a number is even or odd in PHP,small,coding,test,v2
+418,who painted the mona lisa?,small,trivia,test,v2
+422,"In simple words, what does cloud computing mean?",small,definitions,test,v1
+423,code for a hello world program pls,small,coding,test,v2
+448,is bangalore in karnataka,small,yes_no,test,v2
+460,can you make checking valid parentheses,medium,coding,test,v2
+462,"Design a log aggregation pipeline that supports 100,000 requests per second with GDPR data residency requirements and zero downtime deployments. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+466,explain what recursion is in simple terms,medium,explain_concept,test,v2
+470,explain: git stash pop,medium,explain_code,test,v2
+488,Write a Python function that transposes a matrix.,medium,code_short,test,v1
+501,how to implement a decorator that logs function execution time in Rust,medium,coding,test,v2
+502,what do you mean by a password maanger,small,definitions,test,v2
+509,pls implement a multi-tenant saas backend with row level security,advanced,coding,test,v2
+513,"a loan of rs 75000 at 12% annual interest is repaid in equal monthly installments over 3 years. derive the emi formula, compute the total interest paid, and show how the principal component changes over time with explanation",advanced,math_proof,test,v2
+515,urgent: show me insertion sort,medium,coding,test,v2
+520,What is 67 + 81?,small,arithmetic_simple,test,v1
+521,our checkout API p99 latency doubled after a database migration. cpu looks normal but GC pauses increased. walk through a root cause analysis with ranked hypotheses and how to verify each,advanced,incident_analysis,test,v2
+524,"analyze the impact of remote work becoming permanent on the Indian startup ecosystem. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+537,Find the maximum area of a rectangle inscribed in the ellipse x^2/9 + y^2/4 = 1 using calculus.,advanced,math_multistep,test,v1
+538,"Design a collaborative document editor that supports 100,000 requests per second with GDPR data residency requirements and strict consistency for payments. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+540,What is the capital of Greece?,small,facts,test,v1
+545,bro how to write edit distance with the operations reconstructed,advanced,coding,test,v2
+555,okay cool,small,chat,test,v2
+557,make printing the first 10 fibonacci numbers,small,coding,test,v2
+564,What is the capital of Turkey?,small,facts,test,v1
+571,create a chess engine with alpha-beta pruning using c,advanced,coding,test,v2
+573,"Design a ticket booking system that supports 10 million daily active users with zero downtime deployments and a limited infrastructure budget. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+579,implement a hello world program,small,coding,test,v2
+581,implement centering a div using css,small,coding,test,v2
+584,how to write printing my name 5 times,small,coding,test,v2
+587,help me write to a client about a revised project timeline,medium,write_message,test,v2
+591,Compare pandas and Polars for processing 5 GB CSV files. Keep it practical and give a short recommendation.,medium,compare_options,test,v1
+592,Give a complete solution with a proof of correctness and complexity analysis: Implement consistent hashing with virtual nodes.,advanced,algorithm_design,test,v1
+606,What is the capital of Nigeria?,small,facts,test,v1
+612,"A bag contains 7 red, 5 blue and 7 green balls. Three balls are drawn without replacement. What is the probability that exactly two of them have the same color? Show your full working.",advanced,math_multistep,test,v1
+615,"Rewrite this to sound more professional: 'can u check if the invoice was paid, finance keeps ignoring me'",medium,rewrite_text,test,v1
+617,write code for reversing a linked list in Kotlin,medium,coding,test,v2
+619,thanks!,small,chat_trivia,test,v1
+634,can you write a simple SQL query to select all rows from a table,small,coding,test,v2
+635,spell the word necessary,small,chat_trivia,test,v1
+642,i love you in german,small,translate_short,test,v2
+651,Explain what this Python code does: print([x * x for x in range(10) if x % 2 == 0]),medium,explain_code,test,v1
+664,write a php program for finding the sum of numbers from 1 to n,small,coding,test,v2
+667,what is the speed of light approximately?,small,trivia,test,v2
+675,Is mercury a metal? Answer yes or no.,small,yes_no,test,v1
+679,what is the opposite of ancient?,small,trivia,test,v2
+681,pandas code to group by a column and take the mean,medium,spreadsheet_data,test,v2
+686,"analyze the impact of open sourcing a core product on a mid-sized IT services company. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+687,write code for converting an integer to a string in kotlin,small,coding,test,v2
+689,"This async code is no faster than synchronous code. Explain why, then rewrite it to fetch 100 URLs concurrently with a concurrency limit and proper error handling:
+
+async def main():
+    for url in urls:
+        await fetch(url)",advanced,debug_complex,test,v1
+693,what is the largest planet in our solar system?,small,trivia,test,v2
+701,write a Python program for reading a csv file and calculating the average of a column,medium,coding,test,v2
+705,write code for a stream processing engine with windowing and exactly once semantics in Rust,advanced,coding,test,v2
+708,"Design a social news feed that supports millions of concurrent connections with zero downtime deployments and sub-100ms p99 latency. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+709,What is osmosis? Keep it short.,small,definitions,test,v1
+716,write an email to my team about the agenda for tomorrow's sprint planning easy way,medium,write_message,test,v2
+722,how to write counting the characters in a string,small,coding,test,v2
+723,can you write a Go program for converting a string to uppercase,small,coding,test,v2
+727,why am i getting indexerror: list index out of range,medium,explain_error,test,v2
+729,give me code for a real time fraud detection pipeline using Kafka and Flink,advanced,coding,test,v2
+736,write a go program for serializing and deserializing a binary tree,advanced,coding,test,v2
+744,help me write to my manager about a request to work from home next week,medium,write_message,test,v2
+747,"Design a log aggregation pipeline that supports a global user base across 5 regions with zero downtime deployments and a limited infrastructure budget. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+755,make the trapping rain water problem,advanced,coding,test,v2
+756,"analyze the impact of a rupee depreciation of 8% on the Indian startup ecosystem. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+766,TypeScript code for Raft leader election,advanced,coding,test,v2
+770,perform a threat model for a CI/CD pipeline using STRIDE and propose mitigations,advanced,security_design,test,v2
+771,write a cuda kernel for matrix multiplication,advanced,coding,test,v2
+784,help me with a shopping cart class in c#,medium,coding,test,v2
+785,hey how to implement a thread-safe LRU cache with TTL expiration in C#,advanced,coding,test,v2
+791,proofread: i will definately call you tomorow.,small,spelling_fix,test,v2
+793,"analyze the impact of a rupee depreciation of 8% on a SaaS company with 50k customers. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+796,Write a Python function that finds all prime numbers up to n.,medium,code_short,test,v1
+800,make printing odd numbers up to 20,small,coding,test,v2
+810,pandas code to rename columns,medium,spreadsheet_data,test,v2
+816,checking if two numbers are equal in TypeScript with comments,small,coding,test,v2
+819,how to implement a convex hull algorithm in Rust,advanced,coding,test,v2
+821,"design a hedging approach for a company with usd revenue and inr costs, comparing forwards, options and natural hedges with scenarios",advanced,legal_finance,test,v2
+830,What does this bash command do? ls -l | awk '{print $5}' | sort -n | tail -1,medium,explain_code,test,v1
+837,code for counting word frequency in a text,medium,coding,test,v2
+843,how to write scraping a web page title using requests and BeautifulSoup,medium,coding,test,v2
+858,meaning of a habitat,small,definitions,test,v2
+863,capital of China?,small,facts,test,v2
+865,"Analyze the trade-offs between Kafka and RabbitMQ for a 10-person startup. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+874,how many ways can the letters of the word statistics be arranged so that no two vowels are adjacent? show the full working,advanced,math_proof,test,v2
+881,what do you mean by a budget,small,definitions,test,v2
+882,create reading a text file and printing its contents using js,small,coding,test,v2
+883,what is the national animal of india?,small,trivia,test,v2
+894,"What is the name of the person mentioned in this text? On 22 June 2022, Dr. Priya Nair published a study on sleep and memory. The research followed 120 students for six months, and the paper appeared in a well known psychology journal.",small,long_but_easy,test,v1
+895,Fix the spelling and grammar: We are begining the project nex week and need all the equipement.,small,spelling_fix,test,v1
+905,can you write counting the words in a sentence,small,coding,test,v2
+913,Explain what a database index is to a 10-year-old.,medium,explain_concept,test,v1
+914,why am i getting merge conflict in git,medium,explain_error,test,v2
+927,quick: write a Kotlin program for adding two numbers,small,coding,test,v2
+932,what language is spoken in India,small,facts,test,v2
+939,Give me 8 project ideas for a data science portfolio.,medium,brainstorm,test,v1
+948,show me an html form with name and email fields,small,coding,test,v2
+955,national language of Egypt,small,facts,test,v2
+962,tableau vs power bi for business reporting which is better,medium,compare_options,test,v2
+970,"Analyze the trade-offs between React and server-rendered pages with HTMX for a bank with strict compliance requirements. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+976,Make this message clear and polite: 'the client was kinda rude on the call but whatever',medium,rewrite_text,test,v1
+982,"Make this message clear and polite: 'thx for the help, ur a lifesaver, will return the favor'",medium,rewrite_text,test,v1
+984,write a distributed task scheduler with retries and priortiies,advanced,coding,test,v2
+988,implement converting an integer to a string,small,coding,test,v2
+1002,"hi, how to write a REST API with CRUD operations for todos using Flask",medium,coding,test,v2
+1006,write a debounce function in javascript,medium,coding,test,v2
+1008,"system design: a metrics monitoring system, petabytes of data, a small team of 8 engineers",advanced,system_design,test,v2
+1009,"system design: an online exam proctoring system, users in 10 countries, a small team of 8 engineers",advanced,system_design,test,v2
+1017,correct the grammar: Pleae find the attatched file.,small,spelling_fix,test,v2
+1018,which planet is known as the red planet?,small,chat_trivia,test,v1
+1024,i need bubble sort,medium,coding,test,v2
+1029,should i use GPT-4o mini or GPT-4o for a customer support bot,medium,compare_options,test,v2
+1030,Write a polite email to my team about a change in the meeting schedule.,medium,email_writing,test,v1
+1034,"if 4 workers can finish a job in 15 days, how many days will 12 workers take?",medium,word_problem_2step,test,v2
+1036,a url meaning,small,definitions,test,v2
+1038,Fix the spelling and grammar: Plese confrim your adress and phone numbr.,small,spelling_fix,test,v1
+1044,"Design an e-commerce checkout that supports 100,000 requests per second with GDPR data residency requirements and sub-100ms p99 latency. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+1046,"Compute the eigenvalues and eigenvectors of the matrix [[4,1],[2,3]] and explain whether it is diagonalizable.",advanced,math_multistep,test,v1
+1053,make a simple temperature converter,small,coding,test,v2
+1055,can you wirte the Aho-Corasick algorithm,advanced,coding,test,v2
+1058,write an email to my bank about a wrong transaction on my account,medium,write_message,test,v2
+1060,Compare PyTorch and TensorFlow for research prototyping. Keep it practical and give a short recommendation.,medium,compare_options,test,v1
+1061,Give a complete solution with a proof of correctness and complexity analysis: Count the inversions in an array in O(n log n).,advanced,algorithm_design,test,v1
+1064,give me code for adding two numbers pls,small,coding,test,v2
+1067,"we have 15 engineers and 9 months. plan the migration of a data warehouse while guaranteeing customer-facing SLAs. include staging, risks, rollback and how you would measure success",advanced,constrained_planning,test,v2
+1068,What currency is used in Sweden?,small,facts,test,v1
+1072,give me code for finding the largest of two numbers,small,coding,test,v2
+1078,"analyze the impact of generative ai adoption on a mid-sized it services company. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+1079,explain how vaccines work with an example,medium,explain_concept,test,v2
+1082,how to implement a stream processing engine with windowing and exactly once semantics in c,advanced,coding,test,v2
+1092,"Design a URL shortener that supports millions of concurrent connections with zero downtime deployments and sub-100ms p99 latency. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+1093,code for a time series database with compression,advanced,coding,test,v2
+1101,write a neural network from scratch with backpropagation using only numpy,advanced,coding,test,v2
+1103,write an email to a friend about canceling plans politely,medium,write_message,test,v2
+1107,Rewrite this to sound more professional: 'i think we should maybe not launch yet cuz testing isnt done',medium,rewrite_text,test,v1
+1109,quick: Postman vs curl for testing APIs which is better,medium,compare_options,test,v2
+1110,explain zero knowledge proofs and how zk-snarks work at a high level with the key math,advanced,deep_explanation,test,v2
+1124,help me with the fibonacci series using memoization in kotlin step by step,medium,coding,test,v2
+1130,help me with a stack implemented using an array in Kotlin,medium,coding,test,v2
+1134,"design a search autocomplete service for 50 million users. explain the data model, caching, sharding and failure handling, keeping 99.99% uptime in mind",advanced,system_design,test,v2
+1150,help me with finding duplicates in an array in Java,medium,coding,test,v2
+1162,"a program that prints ""Hello"" 10 times in JavaScript",small,coding,test,v2
+1167,create finding the sum of numbers from 1 to n using javascript,small,coding,test,v2
+1169,give me a step by step approach to negotiate salary for a new job,medium,advice_howto,test,v2
+1170,"What is the main idea of this passage, and what supports it? Sleep is essential for health. During deep sleep the body repairs tissue and the brain consolidates memories, while chronic sleep loss is linked to weaker immunity, poor concentration and a higher risk of heart disease. Experts recommend seven to nine hours for most adults and a consistent bedtime routine.",medium,summarize_text,test,v1
+1177,make a time series database with compression,advanced,coding,test,v2
+1179,Go code for a trie based autocomplete system with rakning pls,advanced,coding,test,v2
+1184,build a risk-adjusted valuation for a pre-revenue biotech with a phase 2 trial using probability of success at each stage,advanced,legal_finance,test,v2
+1190,"Analyze the trade-offs between PostgreSQL and MongoDB for a 10-person startup. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+1194,Convert 10 miles to kilometers.,small,unit_conversion,test,v1
+1195,how to write a weather app that calls a public API,medium,coding,test,v2
+1201,Is a bat a bird? Answer yes or no.,small,yes_no,test,v1
+1203,"design an end to end ml pipeline for search ranking covering data validation, feature engineering, model selection, evaluation, monitoring and retraining",advanced,ml_design,test,v2
+1215,Translate 'Thank you very much' into Portuguese.,small,translate_short,test,v1
+1218,fix spelling: I cant beleive how fast the yaer went.,small,spelling_fix,test,v2
+1230,"In simple words, what does GDP mean?",small,definitions,test,v1
+1238,"Solve the system x + y + z = 6, x^2 + y^2 + z^2 = 14, x^3 + y^3 + z^3 = 36 for real x, y, z.",advanced,math_multistep,test,v1
+1239,"design a food delivery platform for 50 million users. explain the data model, caching, sharding and failure handling, keeping regulatory audit trails in mind",advanced,system_design,test,v2
+1244,Suggest 8 weekend project ideas to learn FastAPI.,medium,brainstorm,test,v1
+1252,write an OAuth2 authorization server with PKCE,advanced,coding,test,v2
+1253,Convert 50 kg to pounds.,small,unit_conversion,test,v1
+1256,why am i getting keyerror in a python dictionary,medium,explain_error,test,v2
+1260,"You have two identical eggs and a 100-floor building. Find the minimum number of drops needed in the worst case to determine the highest safe floor, and explain the strategy.",advanced,logic_puzzle,test,v1
+1262,"find the maximum of f(x,y)=xy subject to x^2+y^2=1 usnig Lagrange multipliers and check the second order conditions",advanced,math_proof,test,v2
+1263,Convert 10 meters to feet.,small,unit_conversion,test,v1
+1267,"Give me the three key points from this text as bullets: The Roman Empire reached its greatest extent in the early second century. Its power rested on a professional army, an extensive road network and a legal system that spread across conquered lands. Over time, economic troubles, political instability and pressure on its borders weakened the western half, which fell in 476.",medium,summarize_text,test,v1
+1269,implement A* pathfinding with a custom heuristic on a weighted grid,advanced,coding,test,v2
+1288,write a time series database with compression,advanced,coding,test,v2
+1289,"Make this message clear and polite: 'my laptop died and i lost my slides, need more time'",medium,rewrite_text,test,v1
+1296,write a product description for a portable blender,medium,creative_writing,test,v2
+1304,"Analyze the trade-offs between microservices and a modular monolith for a bank with strict compliance requirements. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+1317,"Analyze the trade-offs between Kafka and RabbitMQ for a team with limited DevOps experience. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+1321,what are the most likely attack paths against an IoT smart lock system and how would you prioritize defenses?,advanced,security_design,test,v2
+1330,make checking if a number is even or odd,small,coding,test,v2
+1332,"summarize this in 2 lines: Regular exercise improves heart health, mood and sleep quality. Even brisk walking for thirty minutes a day lowers the risk of chronic disease. People who struggle to stay consistent usually do better with small goals, a fixed schedule and a partner who holds them accountable.",medium,summarize_text,test,v2
+1337,can you write sorting a list of numbers,small,coding,test,v2
+1356,Give a complete solution with a proof of correctness and complexity analysis: Merge k sorted lists efficiently.,advanced,algorithm_design,test,v1
+1360,code for inorder traversal of a binary search tree,medium,coding,test,v2
+1363,TypeScript code for a Kalman filter for tracking,advanced,coding,test,v2
+1377,What is inflation? Keep it short.,small,definitions,test,v1
+1379,"hi, create checking if two numbers are equal using c with comments",small,coding,test,v2
+1400,how to write printing the alphabet from a to z,small,coding,test,v2
+1407,"Analyze the trade-offs between fine-tuning an LLM and retrieval-augmented generation for a 10-person startup. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+1408,make finding the median of two sorted arrays in logarithmic time,advanced,coding,test,v2
+1417,can you help me with joining two strings in Rust,small,coding,test,v2
+1419,can you write printing the multiplication table of 5,small,coding,test,v2
+1420,write a short speech for a team after a tough quarter,medium,creative_writing,test,v2
+1423,"Evaluate the integral of x^2 e^x dx using integration by parts, then use the result to compute the definite integral from 0 to 1.",advanced,math_multistep,test,v1
+1428,write a product description for wireless earbuds with 30 hour battery,medium,creative_writing,test,v2
+1430,"What is the name of the person mentioned in this text? The workshop on 18 November 2025 will be led by Aisha Rahman, a senior designer. Participants should bring a laptop and arrive by nine in the morning, because the first session starts promptly at nine thirty.",small,long_but_easy,test,v1
+1436,how to write checking if a string is empty,small,coding,test,v2
+1447,"i need checking if a number is positive, negative or zero",small,coding,test,v2
+1450,create finding the longest word in a sentence using JavaScript,medium,coding,test,v2
+1452,What is 42 + 35?,small,arithmetic_simple,test,v1
+1453,explain how DNS works to a beginner with explanation,medium,explain_concept,test,v2
+1458,how to clear the terminal,small,easy_commands,test,v2
+1462,how to implement a function to flatten a nested list in php,medium,coding,test,v2
+1467,"Extract the date mentioned in this text: On 22 June 2022, Dr. Priya Nair published a study on sleep and memory. The research followed 120 students for six months, and the paper appeared in a well known psychology journal.",small,long_but_easy,test,v1
+1473,"how would you handle data leakage, class imbalance and concept drift in anomaly detection in server metrics? give a concrete plan with comments",advanced,ml_design,test,v2
+1475,Write a JavaScript function that calculates the factorial of a number recursively.,medium,code_short,test,v1
+1479,What is 63 minus 16?,small,arithmetic_simple,test,v1
+1481,haha nice,small,chat,test,v2
+1493,shortcut to copy and paste on windows,small,easy_commands,test,v2
+1502,"analyze the impact of a four-day work week on small manufacturers in India. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+1504,"we have 10 engineers and 9 months. plan the migration of a data warehouse while guaranteeing data consistency. include staging, risks, rollback and how you would measure success",advanced,constrained_planning,test,v2
+1505,make quick sort,medium,coding,test,v2
+1512,help me with a mark and sweep garbage collector in python dsa,advanced,coding,test,v2
+1530,"On an island, knights always tell the truth and knaves always lie. A says ""B is a knave."" B says ""A and I are of the same type."" Determine who is who.",advanced,logic_puzzle,test,v1
+1535,code for a distributed rate limiter using Redis and Lua scripts pls,advanced,coding,test,v2
+1537,"Solve the following problem in Python and explain your approach, complexity, and edge cases: Implement a thread-safe bounded blocking queue.",advanced,algorithm_design,test,v1
+1539,please create finding duplicates in an array using Rust dsa,medium,coding,test,v2
+1542,"analyze the impact of generative ai adoption on the indian startup ecosystem. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+1559,help me with a for loop that prints squares of numbers 1 to 5 in javascript,small,coding,test,v2
+1561,Translate 'What time is it?' into Italian.,small,translate_short,test,v1
+1565,how many minutes are in a day?,small,trivia,test,v2
+1566,Think through the major risks and failure modes of this goal and propose a strategy: move a legacy COBOL banking system to a modern stack.,advanced,strategic_plan,test,v1
+1567,"Explain the difference between INNER JOIN, LEFT JOIN and FULL OUTER JOIN with a small example.",medium,sql,test,v1
+1575,how to write rotating an array by k positions,medium,coding,test,v2
+1577,"A bag contains 5 red, 5 blue and 3 green balls. Three balls are drawn without replacement. What is the probability that exactly two of them have the same color? Show your full working.",advanced,math_multistep,test,v1
+1580,Explain big O notation to a 10-year-old.,medium,explain_concept,test,v1
+1584,"design a metrics monitoring system for traffic spikes of 20x during events. explain the data model, caching, sharding and failure handling, keeping multi-region failover in mind step by step",advanced,system_design,test,v2
+1592,write printing odd numbers up to 20,small,coding,test,v2
+1599,"Design a ride-sharing dispatch system that supports a global user base across 5 regions with a limited infrastructure budget and 99.99% availability. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+1611,what does this sql do: SELECT name FROM users WHERE id IN (SELECT user_id FROM orders GROUP BY user_id HAVING COUNT(*) > 5);,medium,explain_code,test,v2
+1617,"write code for a job queue with retries, dead letter queues and priorities in c++",advanced,coding,test,v2
+1626,what is the capital of karnataka?,small,trivia,test,v2
+1636,"What is the sentiment of this review? 'Pretty average coffee, nothing to complain about.'",small,sentiment,test,v1
+1647,explain backpropagation through time and why vanishing gradients occur in RNNs,advanced,deep_explanation,test,v2
+1667,Write a shell command to show the 10 most frequent words in a text file.,medium,regex_shell,test,v1
+1669,"Analyze the trade-offs between REST and GraphQL for a company expanding to Asia. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+1672,what does DNS stand for,small,acronyms,test,v2
+1673,Convert 12 liters to gallons.,small,unit_conversion,test,v1
+1676,wirte printing the multiplication table of 5,small,coding,test,v2
+1679,translate 'how are you' to Tamil,small,translate_short,test,v2
+1685,Give a complete solution with a proof of correctness and complexity analysis: Implement a text diff algorithm like the one used in Git.,advanced,algorithm_design,test,v1
+1688,i need a suffix automaton,advanced,coding,test,v2
+1692,write a suffix automaotn,advanced,coding,test,v2
+1700,show me reading a text file and printing its contents,small,coding,test,v2
+1704,"Solve the following problem in Python and explain your approach, complexity, and edge cases: Find the shortest paths in a graph that may have negative edge weights and detect negative cycles.",advanced,algorithm_design,test,v1
+1710,explain what virtual memory is to a beginner,medium,explain_concept,test,v2
+1718,Give me 10 name ideas for a coffee shop that also sells books.,medium,brainstorm,test,v1
+1719,tips to save money every month,medium,advice_howto,test,v2
+1726,show me a B-tree with insert and delete,advanced,coding,test,v2
+1740,"A recipe uses 4 cups of flour for 12 cookies. How many cups of flour are needed for 48 cookies, and how many full batches of 12 is that?",medium,word_problem_2step,test,v1
+1742,implement a basic html page with a heading with comments,small,coding,test,v2
+1753,What is DNA? Keep it short.,small,definitions,test,v1
+1759,"analyze the impact of a ban on single use plastic on a saas company with 50k customers. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+1766,write a Rust program for a SAT solver using DPLL,advanced,coding,test,v2
+1767,implement a responsive navbar using css flexbox,medium,coding,test,v2
+1771,i need sorting a list of numbers,small,coding,test,v2
+1780,give me code for a decorator that logs function execution time,medium,coding,test,v2
+1781,write a shopping cart class,medium,coding,test,v2
+1784,help me write to an old colleague about reconnecting and asking for a referral,medium,write_message,test,v2
+1789,i need a basic HTML page with a heading,small,coding,test,v2
+1791,make subtractnig two numbers dsa,small,coding,test,v2
+1793,"Extract the date mentioned in this text: Tom Becker opened his bakery on 9 May 2019 with just two employees. Today the bakery has three locations and sells more than forty kinds of bread, cakes and pastries every day.",small,long_but_easy,test,v1
+1797,"we have 6 engineers and 6 months. plan the migration of a data warehouse while guaranteeing zero downtime. include staging, risks, rollback and how you would measure success",advanced,constrained_planning,test,v2
+1798,What does this CSS do? .card { display: flex; justify-content: space-between; align-items: center; },medium,explain_code,test,v1
+1802,"Design a social news feed that supports a global user base across 5 regions with GDPR data residency requirements and sub-100ms p99 latency. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+1805,"Classify the sentiment of this review (positive, negative or neutral): 'It works as described, nothing special.'",small,sentiment,test,v1
+1809,find the number of derangements of 6 items and derive the general formula,advanced,math_proof,test,v2
+1816,"we are a seed stage startup. compare issuing a SAFE vs a convertible note, model the dilution under three valuation caps and recommend one",advanced,legal_finance,test,v2
+1824,"system design: a driver matching service for ride hailing, petabytes of data, p99 under 200 ms",advanced,system_design,test,v2
+1826,Give a complete solution with a proof of correctness and complexity analysis: Find all bridges in an undirected graph.,advanced,algorithm_design,test,v1
+1827,write a short story about a chef who loses his sense of taste,medium,creative_writing,test,v2
+1831,"Write a git command sequence to create a feature branch, commit, and push it for review.",medium,regex_shell,test,v1
+1835,write a responsive navbar using CSS flexbox,medium,coding,test,v2
+1841,"how would you handle data leakage, class imbalance and concept drift in search ranking? give a concrete plan",advanced,ml_design,test,v2
+1842,"A bag contains 6 red, 7 blue and 3 green balls. Three balls are drawn without replacement. What is the probability that exactly two of them have the same color? Show your full working.",advanced,math_multistep,test,v1
+1860,a browser meaning,small,definitions,test,v2
+1872,explain a bug in one line,small,definitions,test,v2
+1885,"what does this line do: df.groupby(""city"")[""sales""].sum().sort_values(ascending=False).head(5)",medium,explain_code,test,v2
+1886,show me a hello world react component,small,coding,test,v2
+1887,write code for an LFU cache with O(1) operations,advanced,coding,test,v2
+1888,Is Brazil a country in Europe? Answer yes or no.,small,yes_no,test,v1
+1894,write a short speech for a college farewell,medium,creative_writing,test,v2
+1900,jenkins vs github actions for a small team which is better,medium,compare_options,test,v2
+1903,"Design a ride-sharing dispatch system that supports 100,000 requests per second with sub-100ms p99 latency and a limited infrastructure budget. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+1904,how to write finding the largest of two numbers easy way,small,coding,test,v2
+1906,help me with printing the ascii value of a character in c,small,coding,test,v2
+1907,finding the area of a circle in Python,small,coding,test,v2
+1908,explain how RLHF works and its failure modes,advanced,deep_explanation,test,v2
+1916,explain eigenvalue decomposition and SVD and how PCA uses them,advanced,deep_explanation,test,v2
+1921,"analyze the pros and cons of an employee stock option plan with 4 year vesting and a 1 year cliff, including tax impact and retention effects",advanced,legal_finance,test,v2
+1924,what is the opposite of hot?,small,chat_trivia,test,v1
+1926,Brainstorm 5 slogans for an eco-friendly water bottle brand.,medium,brainstorm,test,v1
+1928,bro how to implement a binary to decimal converter in Kotlin,medium,coding,test,v2
+1929,"Solve the following problem in Python and explain your approach, complexity, and edge cases: Solve the 0/1 knapsack problem and show how to reduce its space usage.",advanced,algorithm_design,test,v1
+1937,A car drives at 60 km/h for 1 hours and then at 100 km/h for 1 hours. What is its average speed for the whole trip?,medium,word_problem_2step,test,v1
+1938,make edit distance with the operations reconstructed pls,advanced,coding,test,v2
+1953,Write a JavaScript function that rotates a list by k positions.,medium,code_short,test,v1
+1956,our recommendation service p99 latency doubled after a config change to the connection pool size. cpu looks normal but only one region is affected. walk through a root cause analysis with ranked hypotheses and how to verify each,advanced,incident_analysis,test,v2
+1959,what is the plural of mouse?,small,chat_trivia,test,v1
+1967,can you create a sudoku solver using c#,advanced,coding,test,v2
+1969,"pls we have 15 engineers and 9 months. plan the migration of a monolithic rails app while guaranteeing pci compliance. include staging, risks, rollback and how you would measure success",advanced,constrained_planning,test,v2
+1972,i need finding the sum of digits of a number,small,coding,test,v2
+1977,Explain how GPS finds your location to a high school student with a simple analogy.,medium,explain_concept,test,v1
+1978,"can you what is the main point of this passage? Electric scooters have become popular in many cities because they are cheap and convenient for short trips. However, cities report problems with sidewalk clutter, accidents, and battery waste. Some places now limit speeds, require parking zones, and cap the number of operators to reduce the downsides.",medium,summarize_text,test,v2
+1994,"explain how TCP congestion control works including slow start, CUBIC and BBR",advanced,deep_explanation,test,v2
+1996,show me a responsive navbar using CSS flexbox,medium,coding,test,v2
+2009,"What is the main idea of this passage, and what supports it? Inflation measures how quickly prices rise over time. Central banks typically raise interest rates to cool it, which makes borrowing more expensive and slows spending. Critics argue that higher rates can also hurt employment, so policymakers try to balance price stability against economic growth.",medium,summarize_text,test,v1
+2012,compute the determinant of the 4x4 matrix with entries i+j and explain its rank,advanced,math_proof,test,v2
+2015,write multiplying two numbers,small,coding,test,v2
+2017,code for a generator that yields prime numbers,medium,coding,test,v2
+2021,"Monty Hall variant: there are 100 doors, you pick one, and the host opens 98 goat doors, leaving yours and one other. Should you switch, and what is the probability? Derive it.",advanced,logic_puzzle,test,v1
+2027,Explain how credit scores work to a high school student.,medium,explain_concept,test,v1
+2029,is java the same as javascript,small,yes_no,test,v2
+2034,"This Python code is meant to increment a shared counter from 4 threads, but the final count is sometimes wrong. Explain why and fix it without slowing it down unnecessarily:
+
+counter = 0
+def work():
+    global counter
+    for _ in range(100000):
+        counter += 1",advanced,debug_complex,test,v1
+2036,explain what a closure is in JavaScript to a beginner,medium,explain_concept,test,v2
+2043,give me code for a websocket chat server that handles 10000 concurrent connections with backpressure,advanced,coding,test,v2
+2046,quick: help me with dijkstra's shortest path algorithm in java,medium,coding,test,v2
+2049,show me finding the smallest number in a list in simple way,small,coding,test,v2
+2050,give me code for converting roman numerals to integers,medium,coding,test,v2
+2059,explain how recommendation systems work with an example,medium,explain_concept,test,v2
+2067,"A recipe uses 5 cups of flour for 18 cookies. How many cups of flour are needed for 60 cookies, and how many full batches of 18 is that?",medium,word_problem_2step,test,v1
+2068,"Create a detailed plan to build a fraud detection system for an online marketplace. Include phases, milestones, risks with mitigations, resource needs, and how you would measure success.",advanced,strategic_plan,test,v1
+2069,pls MongoDB vs PostgreSQL for a content management app which is better,medium,compare_options,test,v2
+2072,A fair die is rolled three times. What is the probability that the sum is exactly 10? Show your working.,advanced,math_multistep,test,v1
+2076,i need a REST API with CRUD operations for todos using Flask,medium,coding,test,v2
+2077,Go code for a distributed task scheduler with retries and priorities,advanced,coding,test,v2
+2083,"Classify the sentiment of this review (positive, negative or neutral): 'Good sound quality but the ear cups are uncomfortable after an hour.'",small,sentiment,test,v1
+2084,plan a 3 day trip to goa on a budget,medium,plan_simple,test,v2
+2103,Write a Python function that parses a date string like 2024-03-15 and returns the weekday.,medium,code_short,test,v1
+2106,how to write a signup form with password hashing in Express,medium,coding,test,v2
+2114,a decorator that logs function execution time in C,medium,coding,test,v2
+2117,Explain what encryption is to a high school student.,medium,explain_concept,test,v1
+2123,wrtie finding the GCD and LCM of two numbers,medium,coding,test,v2
+2124,how to implement taking user input and prniting a greeting in Rust asap,small,coding,test,v2
+2144,implement a wetaher app that calls a public api,medium,coding,test,v2
+2145,can you write a context manager for opening and closing files,medium,coding,test,v2
+2150,Give a complete solution with a proof of correctness and complexity analysis: Design an LRU cache with O(1) get and put.,advanced,algorithm_design,test,v1
+2152,"Design an e-commerce checkout that supports 100,000 requests per second with a limited infrastructure budget and sub-100ms p99 latency. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+2154,Write a Python function that checks if a string is a palindrome ignoring punctuation and case.,medium,code_short,test,v1
+2155,can you explain what caching is,medium,explain_concept,test,v2
+2162,Compare Zoom and Microsoft Teams for a company with 200 employees. Keep it practical and give a short recommendation.,medium,compare_options,test,v1
+2164,What is democracy? Keep it short.,small,definitions,test,v1
+2174,"design a code hosting platform like github for 1 million writes per second. explain the data model, caching, sharding and failure handling, keeping 99.99% uptime in mind",advanced,system_design,test,v2
+2176,What is 50% of 60?,small,arithmetic_simple,test,v1
+2181,"Analyze the trade-offs between Kafka and RabbitMQ for a company expanding to Asia. Consider cost, scalability, team skills and long-term maintenance, then give a justified recommendation.",advanced,tradeoff_analysis,test,v1
+2184,php code for merging two sorted arrays,medium,coding,test,v2
+2185,can you write a real time fraud detection pipeline using kafka and flink,advanced,coding,test,v2
+2186,what is 'excuse me' in Telugu,small,translate_short,test,v2
+2191,Write a Python function that finds the second largest number in a list.,medium,code_short,test,v1
+2193,Which continent is Italy in?,small,facts,test,v1
+2196,hey write code for sorting a list of numbers in typescript,small,coding,test,v2
+2199,Give a complete solution with a proof of correctness and complexity analysis: Detect a cycle in a directed graph and return one such cycle.,advanced,algorithm_design,test,v1
+2208,how to implement a simple calculator for two numbers in cpp,small,coding,test,v2
+2210,"Design a video streaming platform that supports millions of concurrent connections with GDPR data residency requirements and a limited infrastructure budget. Cover the architecture, data model, scaling strategy, failure modes and trade-offs.",advanced,system_design,test,v1
+2212,i need a stream processing engine with windowing and exactly once semantics,advanced,coding,test,v2
+2214,a cookie meaning,small,definitions,test,v2
+2218,write a short speech for a hackathon opneing,medium,creative_writing,test,v2
+2222,our auth service p99 latency doubled after a database migration. cpu looks normal but database connections are saturated. walk through a root cause analysis with ranked hypotheses and how to verify each,advanced,incident_analysis,test,v2
+2229,"write a c# program for a program that prints ""hello"" 10 times",small,coding,test,v2
+2236,Translate 'How much does this cost?' into Japanese.,small,translate_short,test,v1
+2247,implement a kd tree with nearest negihbor search,advanced,coding,test,v2
+2248,wirte a login page for an ecommerce site,medium,coding,test,v2
+2255,how to implement finding the smallest number in a list in typescript,small,coding,test,v2
+2256,compare Streamlit and Gradio for a quick ML demo,medium,compare_options,test,v2
+2258,"A recipe uses 2 cups of flour for 24 cookies. How many cups of flour are needed for 30 cookies, and how many full batches of 24 is that?",medium,word_problem_2step,test,v1
+2263,write code for an event sourced odrer system with CQRS,advanced,coding,test,v2
+2273,C# code for wildcard pattern matching,advanced,coding,test,v2
+2274,show me hindley-milner type inference,advanced,coding,test,v2
+2289,"how would you handle data leakage, class imbalance and concept drift in price optimization? give a concrete plan",advanced,ml_design,test,v2
+2301,"a loan of rs 2000000 at 6.5% annual interest is repaid in equal monthly installments over 20 years. derive the emi formula, compute the total interest paid, and show how the principal component changes over time",advanced,math_proof,test,v2
+2341,is gold haevier than silver,small,yes_no,test,v2
+2345,create quick sort using java,medium,coding,test,v2
+2346,give me code for finding the area of a circle step by step,small,coding,test,v2
+2347,i need jwt authentication in an express app,medium,coding,test,v2
+2352,how to write a login page for an ecommerce site,medium,coding,test,v2
+2354,write code for A* pathfinding with a custom heuristic on a weighted grid,advanced,coding,test,v2
+2355,create a sudoku solver using dancing links using JS,advanced,coding,test,v2
+2356,can you write serializing and deserializing a binary tree,advanced,coding,test,v2
+2363,"A warden puts 100 numbered slips in 100 boxes in random order. Each prisoner may open 50 boxes to find their own number, and all must succeed. Describe the strategy that gives about a 31% chance and explain why it works.",advanced,logic_puzzle,test,v1
+2374,compare iphone and an android phone for a first-time smartphone buyer,medium,compare_options,test,v2
+2375,Write a Python function that merges two sorted lists.,medium,code_short,test,v1
+2378,caiptal of sweden? pls,small,facts,test,v2
+2387,"analyze the impact of remote work becoming permanent on a mid-sized IT services company. consider short term and long term effects, second order consequences, and recommend a course of action",advanced,strategic_analysis,test,v2
+2391,What is the capital of Ireland?,small,facts,test,v1
+2400,correct the grammar: I am writting to inquire about the vaccancy.,small,spelling_fix,test,v2
+2406,"design an end to end ML pipeline for price optimization covering data validation, feature engineering, model selection, evaluation, monitoring and retraining",advanced,ml_design,test,v2
+2409,Give a complete solution with a proof of correctness and complexity analysis: Find the longest increasing subsequence in O(n log n).,advanced,algorithm_design,test,v1
+2416,help me with a bank account class with deposit and withdraw in c# easy way,medium,coding,test,v2
+2417,who is the author of Harry Potter?,small,trivia,test,v2

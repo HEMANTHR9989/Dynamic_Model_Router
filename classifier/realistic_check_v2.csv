@@ -1,0 +1,61 @@
+id,prompt,label
+1,write code for hello world,small
+2,python code to add two numbers,small
+3,write code for even or odd,small
+4,code for printing 1 to 100,small
+5,java hello world program,small
+6,how to reverse a string in python,small
+7,sql query to select all from users table,small
+8,html code for a button,small
+9,whats the command to list files in linux,small
+10,what is a variable,small
+11,hii,small
+12,hello how r u,small
+13,what is 15% of 200,small
+14,capital of karnataka,small
+15,full form of ram,small
+16,fix grammar: me and him goes to school yesterday,small
+17,translate good morning to telugu,small
+18,swap two numbers without a temp variable python,small
+19,c program to print table of 7,small
+20,js code for alert box,small
+21,write code for login page ecommerce site,medium
+22,write code for binary search in java,medium
+23,python code for a todo app with flask,medium
+24,explain how jwt works,medium
+25,write a function to check anagram in python,medium
+26,api for user registration using node and mongodb,medium
+27,write sql to find top 3 salaries per department,medium
+28,how to fix cors error in express,medium
+29,"write unit tests for this function: def add(a,b): return a+b",medium
+30,summarize the pros and cons of microservices in 5 bullets,medium
+31,draft email to hr about leave,medium
+32,explain what overfitting is,medium
+33,make a 3 day plan for goa trip on budget,medium
+34,write code for bfs and dfs,medium
+35,regex for indian phone number,medium
+36,react component for a search bar with debounce,medium
+37,explain bubble sort with example code,medium
+38,write code for reading csv and plotting a bar chart using matplotlib,medium
+39,compare mongodb and postgres for my project,medium
+40,how do i prepare for a java interview in a month,medium
+41,write code for trapping rain water problem dsa,advanced
+42,write code for genetic algorithm,advanced
+43,write code for n queens with optimization,advanced
+44,design a url shortener that handles 1 billion urls,advanced
+45,implement an lru cache with ttl thread safe in java,advanced
+46,write code for a sudoku solver,advanced
+47,build a rate limiter using redis that works across multiple servers,advanced
+48,how to design whatsapp system design,advanced
+49,write code for a regex engine,advanced
+50,explain paxos vs raft in detail,advanced
+51,derive backpropagation for lstm,advanced
+52,write a neural network from scratch in numpy with backprop,advanced
+53,"our api latency doubled after deployment, how do i find root cause",advanced
+54,write code for median of two sorted arrays,advanced
+55,build a chat server handling 100k websocket connections,advanced
+56,prove that quicksort average case is nlogn,advanced
+57,design a payment system with exactly once processing,advanced
+58,create a compiler for a simple language,advanced
+59,implement consistent hashing in go,advanced
+60,plan a migration from monolith to microservices for 50 engineers with zero downtime,advanced

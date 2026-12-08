@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime-collected prompts and counters may contain user-provided text.
+classifier/llm_labeled.csv
+classifier/unlabeled_queries_*.csv
+classifier/runs/
+classifier/router_source_counts.json
+*.tmp
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

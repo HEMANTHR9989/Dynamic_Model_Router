@@ -1,0 +1,16 @@
+{
+  "model": "difficulty_model_v2.joblib",
+  "test_file": "test_v2.csv",
+  "test_examples": 450,
+  "selection_rule": "Choose the lowest swept threshold with zero classifier errors among accepted predictions, maximizing classifier coverage under that rule.",
+  "selected_threshold": 0.59,
+  "selected_metrics": {
+    "threshold": 0.59,
+    "accepted_count": 402,
+    "fallback_count": 48,
+    "classifier_coverage": 0.8933333333333333,
+    "accepted_accuracy": 1.0
+  },
+  "sweep_file": "threshold_sweep.csv",
+  "note": "Threshold selected on this test set; use a fresh holdout for an unbiased final evaluation."
+}

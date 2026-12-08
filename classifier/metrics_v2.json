@@ -1,0 +1,164 @@
+{
+  "version": 2,
+  "training_examples": 2976,
+  "original_training_examples": 1969,
+  "llm_labeled_rows": 1011,
+  "llm_labeled_rows_added": 1007,
+  "llm_labeled_duplicates_skipped": 3,
+  "llm_labeled_evaluation_overlap_skipped": 1,
+  "previous_v2_metrics_before_refit": {
+    "test": {
+      "accuracy": 0.9533333333333334,
+      "macro_f1": 0.9535111605075484
+    },
+    "realistic_check": {
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8336668751302897
+    }
+  },
+  "cross_validation_macro_f1": {
+    "fold_scores": [
+      0.9002370170656767,
+      0.9041256544204699,
+      0.8941070781839149,
+      0.8888547225441051,
+      0.8999723721224425
+    ],
+    "mean": 0.8974593688673218,
+    "standard_deviation": 0.005361859176141897
+  },
+  "test": {
+    "examples": 450,
+    "accuracy": 0.96,
+    "macro_f1": 0.9600659992419006,
+    "classification_report": {
+      "small": {
+        "precision": 0.9470198675496688,
+        "recall": 0.9533333333333334,
+        "f1-score": 0.9501661129568106,
+        "support": 150.0
+      },
+      "medium": {
+        "precision": 0.9470198675496688,
+        "recall": 0.9533333333333334,
+        "f1-score": 0.9501661129568106,
+        "support": 150.0
+      },
+      "advanced": {
+        "precision": 0.9864864864864865,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9798657718120806,
+        "support": 150.0
+      },
+      "accuracy": 0.96,
+      "macro avg": {
+        "precision": 0.9601754071952747,
+        "recall": 0.96,
+        "f1-score": 0.9600659992419006,
+        "support": 450.0
+      },
+      "weighted avg": {
+        "precision": 0.9601754071952747,
+        "recall": 0.96,
+        "f1-score": 0.9600659992419006,
+        "support": 450.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "small",
+      "medium",
+      "advanced"
+    ],
+    "confusion_matrix": [
+      [
+        143,
+        6,
+        1
+      ],
+      [
+        6,
+        143,
+        1
+      ],
+      [
+        2,
+        2,
+        146
+      ]
+    ]
+  },
+  "realistic_check": {
+    "examples": 60,
+    "accuracy": 0.8833333333333333,
+    "macro_f1": 0.8830827067669172,
+    "classification_report": {
+      "small": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "medium": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 20.0
+      },
+      "advanced": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 20.0
+      },
+      "accuracy": 0.8833333333333333,
+      "macro avg": {
+        "precision": 0.8856902356902356,
+        "recall": 0.8833333333333334,
+        "f1-score": 0.8830827067669172,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.8856902356902356,
+        "recall": 0.8833333333333333,
+        "f1-score": 0.8830827067669171,
+        "support": 60.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "small",
+      "medium",
+      "advanced"
+    ],
+    "confusion_matrix": [
+      [
+        19,
+        1,
+        0
+      ],
+      [
+        0,
+        18,
+        2
+      ],
+      [
+        1,
+        3,
+        16
+      ]
+    ]
+  },
+  "features_used": [
+    "prompt"
+  ],
+  "ignored_columns": [
+    "id",
+    "category",
+    "split",
+    "source"
+  ],
+  "label_mapping_for_router": {
+    "small": "Small",
+    "medium": "Medium",
+    "advanced": "High"
+  }
+}

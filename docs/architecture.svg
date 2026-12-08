@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="790" viewBox="0 0 1400 790" role="img" aria-labelledby="title desc">
+  <title id="title">Confidence-gated LLM router architecture</title>
+  <desc id="desc">Streamlit sends a prompt to a local TF-IDF Logistic Regression classifier. Confident results skip the LLM labeler. Low-confidence results use a structured-output labeler; valid labels are saved and failures use medium. The final tier selects an answer model.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#101a2b"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8ca3c2"/></marker>
+    <marker id="greenArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4dd2a3"/></marker>
+    <marker id="orangeArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f4b45f"/></marker>
+  </defs>
+  <rect width="1400" height="790" rx="28" fill="url(#bg)"/>
+  <text x="48" y="56" fill="#f3f7ff" font-family="Inter,Segoe UI,sans-serif" font-size="27" font-weight="700">Prompt routing: classify locally, escalate only when uncertain</text>
+
+  <rect x="48" y="130" width="195" height="94" rx="16" fill="#18283c" stroke="#4c6584" stroke-width="2"/>
+  <text x="145" y="168" text-anchor="middle" fill="#f2f6fd" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">User prompt</text>
+  <text x="145" y="196" text-anchor="middle" fill="#b8c7da" font-family="Inter,Segoe UI,sans-serif" font-size="14">Streamlit UI</text>
+
+  <path d="M243 177H300" stroke="#8ca3c2" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="320" y="112" width="270" height="130" rx="16" fill="#172d3a" stroke="#3f8190" stroke-width="2"/>
+  <text x="455" y="151" text-anchor="middle" fill="#b5e9ef" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">Local classifier (v2)</text>
+  <text x="455" y="181" text-anchor="middle" fill="#d8e7ee" font-family="Inter,Segoe UI,sans-serif" font-size="15">TF-IDF + Logistic Regression</text>
+  <text x="455" y="210" text-anchor="middle" fill="#a9bfce" font-family="Inter,Segoe UI,sans-serif" font-size="14">label + max class probability</text>
+
+  <path d="M590 177H647" stroke="#8ca3c2" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M720 102L805 177L720 252L635 177Z" fill="#243044" stroke="#7187a5" stroke-width="2"/>
+  <text x="720" y="170" text-anchor="middle" fill="#f2f6fd" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700">Confidence</text>
+  <text x="720" y="194" text-anchor="middle" fill="#f2f6fd" font-family="Inter,Segoe UI,sans-serif" font-size="16">≥ 0.59?</text>
+
+  <path d="M805 177H879" stroke="#4dd2a3" stroke-width="3" marker-end="url(#greenArrow)"/>
+  <text x="837" y="159" text-anchor="middle" fill="#75e5bf" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">YES</text>
+  <rect x="895" y="125" width="210" height="104" rx="16" fill="#15372f" stroke="#3c9c79" stroke-width="2"/>
+  <text x="1000" y="164" text-anchor="middle" fill="#a9f0d7" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="700">Trust classifier</text>
+  <text x="1000" y="192" text-anchor="middle" fill="#d6f3e9" font-family="Inter,Segoe UI,sans-serif" font-size="14">no labeler call</text>
+
+  <path d="M720 252V316" stroke="#f4b45f" stroke-width="3" marker-end="url(#orangeArrow)"/>
+  <text x="753" y="292" fill="#f7c77e" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">NO</text>
+  <rect x="595" y="335" width="250" height="114" rx="16" fill="#3a2d1b" stroke="#b47b37" stroke-width="2"/>
+  <text x="720" y="375" text-anchor="middle" fill="#ffdc9e" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="700">LLM labeler</text>
+  <text x="720" y="404" text-anchor="middle" fill="#f2e5ce" font-family="Inter,Segoe UI,sans-serif" font-size="14">one structured-output call</text>
+  <text x="720" y="428" text-anchor="middle" fill="#dbc7a9" font-family="Inter,Segoe UI,sans-serif" font-size="13">valid label → save prompt,label</text>
+
+  <path d="M595 391H520V490" stroke="#f4b45f" stroke-width="2.5" fill="none" marker-end="url(#orangeArrow)"/>
+  <rect x="386" y="505" width="260" height="88" rx="16" fill="#302a20" stroke="#9a7848" stroke-width="2"/>
+  <text x="516" y="542" text-anchor="middle" fill="#ffe0a6" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="700">Invalid / failed label</text>
+  <text x="516" y="569" text-anchor="middle" fill="#eee1ce" font-family="Inter,Segoe UI,sans-serif" font-size="14">use medium; save nothing</text>
+
+  <path d="M1105 177H1160V310H1070" stroke="#8ca3c2" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M845 392H1160V310H1070" stroke="#8ca3c2" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M646 550H1160V310H1070" stroke="#8ca3c2" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="890" y="276" width="180" height="70" rx="14" fill="#22283a" stroke="#777da8" stroke-width="2"/>
+  <text x="980" y="307" text-anchor="middle" fill="#e4e4ff" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="700">Final tier</text>
+  <text x="980" y="329" text-anchor="middle" fill="#c3c4dc" font-family="Inter,Segoe UI,sans-serif" font-size="13">small / medium / advanced</text>
+
+  <path d="M1070 311H1110" stroke="#8ca3c2" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1128" y="266" width="225" height="100" rx="16" fill="#1b263a" stroke="#566f97" stroke-width="2"/>
+  <text x="1240" y="302" text-anchor="middle" fill="#d6e2ff" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="700">Configured answer model</text>
+  <text x="1240" y="328" text-anchor="middle" fill="#c5d0e2" font-family="Inter,Segoe UI,sans-serif" font-size="13">small / mid / advanced tier</text>
+  <path d="M1240 366V424" stroke="#8ca3c2" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1128" y="444" width="225" height="78" rx="16" fill="#172d3a" stroke="#3f8190" stroke-width="2"/>
+  <text x="1240" y="490" text-anchor="middle" fill="#c8edf1" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="700">Answer returned to UI</text>
+
+  <rect x="48" y="654" width="600" height="84" rx="15" fill="#171f2e" stroke="#37455d" stroke-width="1.5"/>
+  <text x="76" y="688" fill="#d9e4f2" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700">Data loop</text>
+  <text x="76" y="714" fill="#b9c7da" font-family="Inter,Segoe UI,sans-serif" font-size="14">Valid uncertain labels → local training CSV → future model refit</text>
+  <rect x="678" y="654" width="675" height="84" rx="15" fill="#171f2e" stroke="#37455d" stroke-width="1.5"/>
+  <text x="706" y="688" fill="#d9e4f2" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700">Monitoring</text>
+  <text x="706" y="714" fill="#b9c7da" font-family="Inter,Segoe UI,sans-serif" font-size="14">Persistent counters track classifier decisions and LLM fallback share</text>
+</svg>

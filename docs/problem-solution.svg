@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Why confidence-gated model routing</title>
+  <desc id="desc">A one-size-fits-all model either overspends on simple prompts or under-serves difficult prompts. The router predicts difficulty locally and uses stronger models only when needed.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111c32"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#90a8c8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <text x="48" y="54" fill="#f3f7ff" font-family="Inter,Segoe UI,sans-serif" font-size="26" font-weight="700">Why confidence-gated routing?</text>
+  <rect x="48" y="92" width="430" height="218" rx="18" fill="#1c2739" stroke="#39465b" stroke-width="2"/>
+  <text x="78" y="132" fill="#f5b7b7" font-family="Inter,Segoe UI,sans-serif" font-size="19" font-weight="700">One-size-fits-all</text>
+  <text x="78" y="174" fill="#d3deec" font-family="Inter,Segoe UI,sans-serif" font-size="17">Every prompt goes to the same model.</text>
+  <circle cx="86" cy="214" r="5" fill="#ff8585"/><text x="104" y="220" fill="#e5edf7" font-family="Inter,Segoe UI,sans-serif" font-size="16">Simple tasks can cost more than needed.</text>
+  <circle cx="86" cy="252" r="5" fill="#ff8585"/><text x="104" y="258" fill="#e5edf7" font-family="Inter,Segoe UI,sans-serif" font-size="16">Hard tasks may get too little capability.</text>
+  <path d="M500 201H674" stroke="#90a8c8" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="535" y="183" fill="#aebed4" font-family="Inter,Segoe UI,sans-serif" font-size="14">route by difficulty</text>
+  <rect x="704" y="92" width="448" height="218" rx="18" fill="#112d2c" stroke="#2d746c" stroke-width="2"/>
+  <text x="734" y="132" fill="#82e0c7" font-family="Inter,Segoe UI,sans-serif" font-size="19" font-weight="700">Confidence-gated router</text>
+  <text x="734" y="174" fill="#d5f0e9" font-family="Inter,Segoe UI,sans-serif" font-size="17">A local model handles confident prompts.</text>
+  <circle cx="742" cy="214" r="5" fill="#55d6ae"/><text x="760" y="220" fill="#e2f5f0" font-family="Inter,Segoe UI,sans-serif" font-size="16">Only uncertain prompts call the labeler.</text>
+  <circle cx="742" cy="252" r="5" fill="#55d6ae"/><text x="760" y="258" fill="#e2f5f0" font-family="Inter,Segoe UI,sans-serif" font-size="16">Tier-based answer model handles the response.</text>
+</svg>
